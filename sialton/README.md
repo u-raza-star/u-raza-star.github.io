@@ -1,6 +1,6 @@
 # Sialton Industries website (v3, owner review)
 
-White/off-white professional theme (Beqo-inspired, not copied): black headlines with one blue accent line, ribbon-S logo with blue dot, black footer, green floating WhatsApp pill. Mobile-first, zoomable,
+White/off-white professional theme (Beqo-inspired, not copied): black headlines with one blue accent line, original ribbon-S logo (no dot — distinct mark, no copied elements), black footer, green floating WhatsApp pill. Mobile-first, zoomable,
 header in normal flow (scrolls away), slim mobile Quote + WhatsApp bar.
 No prices anywhere. No fake reviews, samples, certificates or claims.
 All garment images are SVG design visuals, labelled "Design visual" — image slots
