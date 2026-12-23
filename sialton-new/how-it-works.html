@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How it works | Sialton Industries</title>
+<meta name="description" content="From your idea to quote, sample, production and shipping.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&display=swap">
+<link rel="icon" href="favicon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="brand" href="index.html"><svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="11" fill="#0f1b2d"/><path d="M34 13H20a5.5 5.5 0 0 0 0 11h8a5.5 5.5 0 0 1 0 11H14" fill="none" stroke="#c6f03c" stroke-width="8" stroke-linecap="round"/><path d="M34 13H20a5.5 5.5 0 0 0 0 11h8a5.5 5.5 0 0 1 0 11H14" fill="none" stroke="#0f1b2d" stroke-width="1.6" stroke-dasharray="3.2 3"/></svg><span><b>SIALTON</b><small>INDUSTRIES</small></span></a>
+<button id="menuBtn" aria-expanded="false" aria-controls="menu">Menu</button>
+<nav id="menu" aria-label="Main">
+<a href="index.html">Home</a>
+<a class="all" href="products.html">All products</a>
+<details><summary>Products</summary><div class="mega"><div><h4>Team uniforms</h4><a href="soccer-kits.html">Soccer Kits</a><a href="american-football-uniforms.html">American Football Uniforms</a><a href="basketball-uniforms.html">Basketball Uniforms</a><a href="7-on-7-uniforms.html">7-on-7 Uniforms</a></div><div><h4>Training wear</h4><a href="rash-guards.html">Rash Guards</a><a href="leggings-and-tights.html">Leggings and Tights</a><a href="gym-wear.html">Gym Wear</a><a href="shorts-and-joggers.html">Shorts and Joggers</a></div><div><h4>Casual wear</h4><a href="hoodies-and-sweatshirts.html">Hoodies and Sweatshirts</a><a href="tracksuits.html">Tracksuits</a><a href="polo-shirts-and-t-shirts.html">Polo Shirts and T-Shirts</a></div><div><h4>Accessories</h4><a href="custom-caps.html">Custom Caps</a><a href="gym-gloves-and-accessories.html">Gym Gloves and Accessories</a></div></div></details>
+<a href="how-it-works.html">How it works</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+<a class="btn" href="contact.html#quote">Get a quote</a>
+</nav></div></header>
+<main><section class="hero"><div class="wrap"><h1>How an order works</h1><p>Four steps. You approve the price and the sample before we make your full order.</p></div></section><section id="process" class="dark"><div class="wrap"><h2>How it works</h2><ol class="steps">
+<li><h3>Send your idea</h3><p>Product, quantity, sizes, logo and the date you need it.</p></li>
+<li><h3>Get a quote</h3><p>We work out the real cost and send you the price.</p></li>
+<li><h3>Approve a sample</h3><p>We make a sample. You ask for changes or approve it.</p></li>
+<li><h3>Production and shipping</h3><p>We make your order and agree the shipping method with you.</p></li></ol></div></section>
+<section><div class="wrap"><h2>Make it yours</h2><ul class="ticks">
+<li>Your club or brand logo</li><li>Your colours and design</li><li>Player names and numbers</li><li>Sizes agreed with you before sampling</li></ul></div></section>
+<section class="tint"><div class="wrap narrow"><h2>What to send us</h2><ul class="ticks"><li>The product you want</li><li>How many, in which sizes</li><li>Your logo file</li><li>Colours or a reference picture</li><li>Delivery country</li><li>The date you need it</li></ul></div></section><section id="quote" class="tint"><div class="wrap narrow"><h2>Ask for a quote</h2>
+<p>Fill this in and we prepare your message. Nothing is sent until you send it yourself.</p>
+<form id="form">
+<label for="name">Your name</label><input id="name" required autocomplete="name">
+<label for="club">Club, gym or brand (optional)</label><input id="club" autocomplete="organization">
+<label for="country">Country</label><input id="country" required autocomplete="country-name">
+<label for="product">Product</label><select id="product"><option>Soccer Kits</option><option>American Football Uniforms</option><option>Basketball Uniforms</option><option>7-on-7 Uniforms</option><option>Rash Guards</option><option>Leggings and Tights</option><option>Gym Wear</option><option>Shorts and Joggers</option><option>Hoodies and Sweatshirts</option><option>Tracksuits</option><option>Polo Shirts and T-Shirts</option><option>Custom Caps</option><option>Gym Gloves and Accessories</option><option>Something else</option></select>
+<label for="qty">Quantity</label><input id="qty" type="number" min="1" required inputmode="numeric">
+<label for="details">Details (sizes, colours, logo, date needed)</label><textarea id="details" rows="4"></textarea>
+<button class="btn">Prepare my message</button>
+</form>
+<div id="out" hidden><label for="msg">Your message</label><textarea id="msg" rows="8" readonly></textarea>
+<div class="row"><button class="btn" id="copy" type="button">Copy message</button><a class="btn ghost" id="mail">Open email</a><a class="btn ghost" id="wsp" hidden target="_blank" rel="noopener">Open WhatsApp</a></div>
+<p id="status" role="status">Send it to <b class="sel">sales@example.com</b>. Attach your logo or design to the email.</p></div>
+</div></section></main>
+<footer><div class="wrap cols">
+<div><a class="brand" href="index.html"><svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="11" fill="#0f1b2d"/><path d="M34 13H20a5.5 5.5 0 0 0 0 11h8a5.5 5.5 0 0 1 0 11H14" fill="none" stroke="#c6f03c" stroke-width="8" stroke-linecap="round"/><path d="M34 13H20a5.5 5.5 0 0 0 0 11h8a5.5 5.5 0 0 1 0 11H14" fill="none" stroke="#0f1b2d" stroke-width="1.6" stroke-dasharray="3.2 3"/></svg><span><b>SIALTON</b><small>INDUSTRIES</small></span></a><p>Custom sportswear made to order for clubs, gyms and small brands. Sialkot, Pakistan.</p></div>
+<div><h4>Products</h4><ul><li><a href="products.html#team-uniforms">Team uniforms</a></li><li><a href="products.html#training-wear">Training wear</a></li><li><a href="products.html#casual-wear">Casual wear</a></li><li><a href="products.html#accessories">Accessories</a></li></ul></div>
+<div><h4>Company</h4><ul><li><a href="about.html">About</a></li><li><a href="how-it-works.html">How it works</a></li><li><a href="privacy.html">Privacy policy</a></li></ul></div>
+<div><h4>Contact</h4><ul><li class="sel">sales@example.com</li><li>WhatsApp: +92 000 0000000</li><li>Sialkot, Pakistan</li></ul></div>
+</div><p class="wrap copy">&copy; 2026 Sialton Industries</p></footer>
+<a class="wa" href="contact.html#quote">WhatsApp / Quote</a>
+<script src="site.js"></script>
+</body></html>
